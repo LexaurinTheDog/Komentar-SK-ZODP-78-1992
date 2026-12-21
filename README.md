@@ -2,7 +2,7 @@
 
 Odborný komentár k zákonu Slovenskej národnej rady o daňových poradcoch a Slovenskej komore daňových poradcov – základnému predpisu, ktorý vymedzuje daňové poradenstvo ako regulovanú podnikateľskú činnosť, upravuje podmienky získania osvedčenia (vzdelanie, prax, odborná skúška, bezúhonnosť), vznik oprávnenia zápisom do zoznamu, pozastavenie a zánik oprávnenia, prístup štátnych príslušníkov členských štátov k profesii, výkon daňového poradenstva právnickými osobami, práva a povinnosti daňového poradcu (zmluva s klientom, nezávislosť, mlčanlivosť, zodpovednosť za škodu, povinné poistenie), postavenie asistenta daňového poradcu, organizáciu a hospodárenie Slovenskej komory daňových poradcov, disciplinárnu zodpovednosť a pokuty za neoprávnený výkon daňového poradenstva.
 
-Komentár obsahuje **47 jednotiek** (§ 1 – § 34 vrátane písmenových paragrafov a prílohu) v **2 kapitolách**. Pri každej jednotke je uvedené doslovné znenie a súvislý výklad.
+Komentár obsahuje **47 jednotiek** (§ 1 – § 34 vrátane písmenových paragrafov a prílohy) v **2 kapitolách**. Pri každej jednotke je uvedené doslovné znenie a súvislý výklad.
 
 ## Základné údaje
 
