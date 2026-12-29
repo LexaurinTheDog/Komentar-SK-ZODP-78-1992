@@ -74,6 +74,13 @@ Výkladovú pozornosť si zaslúžia vnútorné odkazy v odseku 1. Ustanovenie o
 
 Druhá veta odseku 1 a odsek 2 rozširujú pojem daňového poradcu aj na **právnickú osobu**. Tá smie daňové poradenstvo poskytovať, ak má túto činnosť zapísanú v obchodnom registri a je zapísaná v zozname; ďalšie podmienky jej zápisu ustanovuje § 8 ods. 7. Fyzické osoby, ktoré v mene právnickej osoby daňové poradenstvo poskytujú, musia mať samy oprávnenie podľa tohto zákona. Právnická osoba je teda len organizačnou formou výkonu profesie; odbornú činnosť vždy vykonávajú oprávnení daňoví poradcovia – fyzické osoby. Na právnickú osobu sa vzťahujú osobitné povinnosti podľa § 15 ods. 2 a dôvody vyčiarknutia podľa § 12.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/30/2018](https://www.nsud.sk/data/att/143/518345.a6a6c7.pdf) — 19. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-30-2018.md)
+  > „Podľa názoru kasačného súdu krajský súd síce správne poukázal na to, že u niektorých povolaní postačuje zápis do zákonom stanoveného zoznamu (registra) na získanie statusu osoby vykonávajúcej toto povolanie (napr. § 4 ods. 1 zákona č. 78/1992 Zb. o daňových poradcoch v znení neskorších predpisov, § 2 ods. 1 zákona č. 382/2004 Z.z. o znalcoch, tlmočníkoch a prekladateľoch v znení neskorších predpisov).“
+- *NSS SR* [9Sžsk/47/2018](https://obcan.justice.sk/content/public/item/b7b4eb52-9e7c-47f4-a315-383ba9ac67d3) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-47-2018.md)
+  > „Ako totiž vyplýva z poznámok pod čiarou k § 5 zákona č. 461/2003 Z. z. v znení účinnom do 31. decembra 2010, bol samostatne zárobkovo činnou osobou aj advokát alebo daňový poradca. Ani Slovenská advokátska komora alebo Slovenská komora daňových poradcov však nevydávajú „povolenia“ na výkon advokácie, ale len vykonajú zápis do určeného zoznamu (§ 2 ods. 1 zákona č. 586/2003 Z. z. o advokácii, § 4 ods. 1 zákona Slovenskej národnej rady č. 78/1992 Zb. o daňových poradcoch a Slovenskej komore daňových poradcov v znení neskorších predpisov).“
+
 ### § 5
 
 **Znenie predpisu:**

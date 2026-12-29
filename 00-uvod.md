@@ -54,7 +54,7 @@ V komentovanom znení odkazujú § 4 ods. 1 a § 28 ods. 1 na zápis „podľa �
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady uvedené v komentári sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady uvedené v komentári sú fiktívne.
 
 ## Licencia a výhrada
 
